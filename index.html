@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XR Data Space</title>
+    <meta name="description" content="可信数据空间研究文献静态展示">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body data-page="home">
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero__glow hero__glow--one"></div>
+        <div class="hero__glow hero__glow--two"></div>
+        <p class="hero__eyebrow">XR Data Space Archive</p>
+        <h1 class="hero__title" id="site-title">XR Data Space</h1>
+        <p class="hero__lead" id="site-description"></p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="./article.html">进入全文</a>
+          <a class="button button--ghost" href="#catalog">查看目录</a>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="summary-card">
+          <p class="summary-card__label">文章档案</p>
+          <h2 class="summary-card__title" id="article-title"></h2>
+          <dl class="meta-grid">
+            <div>
+              <dt>作者</dt>
+              <dd id="article-author"></dd>
+            </div>
+            <div>
+              <dt>作者单位</dt>
+              <dd id="article-affiliation"></dd>
+            </div>
+            <div>
+              <dt>期刊名称</dt>
+              <dd id="article-journal"></dd>
+            </div>
+            <div>
+              <dt>更新时间</dt>
+              <dd id="site-updated"></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="feature-grid">
+          <article class="feature-card">
+            <p class="feature-card__index">01</p>
+            <h3>摘要卡片</h3>
+            <p id="article-excerpt"></p>
+          </article>
+          <article class="feature-card">
+            <p class="feature-card__index">02</p>
+            <h3>关键词</h3>
+            <div class="tag-list" id="keyword-list"></div>
+          </article>
+          <article class="feature-card">
+            <p class="feature-card__index">03</p>
+            <h3>阅读方式</h3>
+            <p>支持目录跳转、分节浏览和适配移动端的长文排版，方便外网直接阅读。</p>
+          </article>
+        </section>
+
+        <section class="catalog" id="catalog">
+          <div class="section-heading">
+            <p class="section-heading__eyebrow">Contents</p>
+            <h2>目录与导航</h2>
+          </div>
+          <div class="catalog__list" id="catalog-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./data/site-data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+  </html>

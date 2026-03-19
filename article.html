@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>全文阅读 | XR Data Space</title>
+    <meta name="description" content="可信数据空间研究文献全文阅读">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body data-page="article">
+    <div class="page-shell page-shell--article">
+      <header class="article-hero">
+        <a class="back-link" href="./index.html">返回首页</a>
+        <p class="article-hero__eyebrow">Academic Reading View</p>
+        <h1 id="reading-title"></h1>
+        <p class="article-hero__meta" id="reading-meta"></p>
+      </header>
+
+      <main class="reading-layout">
+        <aside class="toc-panel">
+          <p class="toc-panel__label">目录</p>
+          <nav id="reading-toc"></nav>
+        </aside>
+
+        <article class="reading-panel">
+          <section class="abstract-panel">
+            <p class="abstract-panel__label">摘要</p>
+            <p id="reading-abstract"></p>
+            <div class="tag-list" id="reading-keywords"></div>
+          </section>
+          <div id="reading-body"></div>
+        </article>
+      </main>
+    </div>
+
+    <script src="./data/site-data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+  </html>
